@@ -1,0 +1,177 @@
+{
+  "admin": {
+    "password": "3e2998378ae347d6820272e62bca3ba52e557a4bc793325ee28f0cdc4c4c8b67",
+    "is_admin": true,
+    "credits": 1000049,
+    "guilds": [],
+    "created": 1796992860.507453
+  },
+  "esf": {
+    "password": "f6988488faaf29275247452c6b0e5ff75d8157c2e259fa04180c4324dfac76d6",
+    "is_admin": false,
+    "credits": 50,
+    "guilds": [
+      {
+        "guild_id": "esf",
+        "clan_id": "esf",
+        "count": 4,
+        "region": "BD",
+        "at": 1796992873.458617
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796992926.4107993
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796992995.091618
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796993015.0282733
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796993024.2346187
+      }
+    ],
+    "created": 1796992860.5084586
+  },
+  "esftfhfth": {
+    "password": "a3b3f006fff074d811b560357e25098382f13c6fba15ee56626081d09cd12376",
+    "is_admin": false,
+    "credits": 40,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796994909.0199685
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796994916.60285
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796994929.2197363
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796995033.7930727
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1796995041.565277
+      }
+    ],
+    "created": 1796994862.388005
+  },
+  "esfdrg4": {
+    "password": "701a14b66fbbe782a846f6a543766347c5554f5008a96d281082cee28ffb96f6",
+    "is_admin": false,
+    "credits": 52,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797000616.941731
+      },
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797001583.3675737
+      }
+    ],
+    "created": 1797000563.2456985
+  },
+  "esfesfsef": {
+    "password": "e0bc60c82713f64ef8a57c0c40d02ce24fd0141d5cc3086259c19b1e62a62bea",
+    "is_admin": false,
+    "credits": 1111111111111367,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797007665.1759338
+      }
+    ],
+    "created": 1797007625.5776947
+  },
+  "122": {
+    "password": "e0bc60c82713f64ef8a57c0c40d02ce24fd0141d5cc3086259c19b1e62a62bea",
+    "is_admin": false,
+    "credits": 360000080,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797036267.6182206
+      }
+    ],
+    "created": 1797035958.5659695
+  },
+  "sefsfsefesf": {
+    "password": "04cc944a845d438240c12755676382b89e1f5cdc46ef5efbdb66ad666fcd8ccc",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797038766.636156
+      }
+    ],
+    "created": 1797038745.5149875
+  },
+  "sfsfsf": {
+    "password": "804f9ea77607921181718b388b928658420622ad40d4f7ae7ce3d74285b972d5",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3090803445",
+        "clan_id": "3090803445",
+        "count": 4,
+        "region": "BD",
+        "at": 1797038803.5866466
+      }
+    ],
+    "created": 1797038793.2109816
+  }
+}
