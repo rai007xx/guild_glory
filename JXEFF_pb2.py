@@ -9,7 +9,7 @@ from google.protobuf import symbol_database as _symbol_database
 
 _sym_db = _symbol_database.Default()
 
-_FD = _descriptor_pb2.DescriptorProto.FieldDescriptorProto
+_FD = _descriptor_pb2.FieldDescriptorProto
 
 def _field(name, number, ftype, label=_FD.LABEL_OPTIONAL, type_name=None):
   kwargs = {
