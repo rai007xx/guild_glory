@@ -158,7 +158,14 @@ _fdp = _descriptor_pb2.FileDescriptorProto(
     ],
 )
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(_fdp)
+_serialized_pb = _fdp.SerializeToString()
+_descriptor_pool.Default().AddSerializedFile(_serialized_pb)
+DESCRIPTOR = _descriptor.FileDescriptor(
+    name='thunderFF.proto',
+    package='',
+    syntax='proto3',
+    serialized_pb=_serialized_pb,
+)
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
 _MAJORLOGINREQ = DESCRIPTOR.message_types_by_name['MajorLoginReq']
