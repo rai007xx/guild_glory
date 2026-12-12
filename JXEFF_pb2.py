@@ -158,7 +158,7 @@ _fdp = _descriptor_pb2.FileDescriptorProto(
     ],
 )
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(_fdp.SerializeToString())
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(_fdp)
 _sym_db.RegisterFileDescriptor(DESCRIPTOR)
 
 _MAJORLOGINREQ = DESCRIPTOR.message_types_by_name['MajorLoginReq']
